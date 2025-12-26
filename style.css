@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Stack+Sans+Text:wght@200..700&family=Volkhov:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type=number] {
+  -moz-appearance: textfield;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    background-color: rgba(215, 215, 215, 0.49);
+    font-family: "Stack Sans Text", sans-serif;
+    background: linear-gradient(270deg, #00c8ff2a, #ff6a0031, #ee097829,  #0073ff37);
+    background-size: 800% 800%;
+    animation: infiniteColor 10s infinite;
+    position: relative;
+}
+
+@keyframes infiniteColor{
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+#container{
+    width: 450px;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+#container h1, p{
+    text-align: center;
+}
+
+#guessField{
+    padding: 1px 40px;
+    border: 1px solid black;
+}
+
+button{
+        cursor: pointer;
+    }
+
+#credit{
+    font-size: 11px;
+    display: flex;
+    position: absolute;
+    bottom: 0px;
+}
+
+/* responsive for mobile device */
+
+@media (max-width: 530px) {
+    
+body{
+    margin: 5px 10px; 
+}
+    
+#container{
+    width: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    }
+
+#container h1{
+    font-size: 23px;
+    }
+
+#guessField{
+    margin: 10px 0px;
+    border: 1px solid black;
+    }
+
+button{
+    display: flex;
+    justify-content: center;
+    cursor: pointer;
+    }
+
+#credit{
+    font-size: 11px;
+    }
+}    
+
+
+@media (max-width: 600px) {
+    
+#container{
+    width: 450px;
+    }
+
+#guessField{
+    border: 1px solid black;
+    }
+
+button{
+    cursor: pointer;
+    }
+
+#credit{
+    font-size: 11px;
+    display: flex;
+    position: absolute;
+    bottom: 0px;
+    }
+}

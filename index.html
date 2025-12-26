@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guess the Number</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="container">
+      <h1>Number Guessing Game</h1>
+
+      <p id="mobile">
+        Guess a Number from 1 to 100 in 7 turns or fewer. We'll tell you if your
+        guess was too high or too low.
+      </p>
+
+      <label>Enter a Guess: </label>
+      <input id="guessField" type="number" />
+      <button id="submit">Submit Guess</button>
+
+      <div id="texts">
+        <p id="guesses"></p>
+        <p id="result"></p>
+        <p id="highOrLow"></p>
+      </div>
+      <p id="credit">Created by Rohit Thapa</p>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
